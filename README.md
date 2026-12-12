@@ -3,5 +3,5 @@ A self-portrait in Paths for the ISTE-454 bonus, November 2026. 33 points; my ow
 beard.
 | My sheet | The app | The app over my sheet |
 |---|---|---|
-| ![sheet](sheet-photo.jpg) | ![face](01-face.png) | ![overlay](02-overlay.png) |
-[Watch the recording](recording.mov)
+| ![sheet](sheet_photo.jpg) | ![face](01_face.png) | ![overlay](02_overlay.png) |
+[Watch the recording](recording.mp4)
